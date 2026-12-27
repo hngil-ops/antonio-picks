@@ -3,6 +3,15 @@
   "disclosure": "쿠팡 파트너스 · 네이버 쇼핑커넥트 · 컬리큐레이터 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "products": [
     {
+      "num": 42,
+      "title": "겨울 기모 고무장갑 2켤레 세트",
+      "price": "6천 원대",
+      "date": "12.27",
+      "tag": "기모고무장갑 겨울고무장갑 주방장갑 설거지장갑 주방용품",
+      "url": "https://link.coupang.com/a/jOTf5TOtoG",
+      "thumb": "assets/thumbs/42.jpg"
+    },
+    {
       "num": 41,
       "title": "싱크대 거름망 100매",
       "price": "5,000원대",
