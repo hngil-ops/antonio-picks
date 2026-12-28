@@ -3,6 +3,15 @@
   "disclosure": "쿠팡 파트너스 · 네이버 쇼핑커넥트 · 컬리큐레이터 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "products": [
     {
+      "num": 44,
+      "title": "신발 발수 스프레이",
+      "price": "1만 원 이하",
+      "date": "12.28",
+      "tag": "신발방수스프레이 발수스프레이 신발관리 겨울신발",
+      "url": "https://link.coupang.com/a/jQxCM3r6su",
+      "thumb": "assets/thumbs/44.jpg"
+    },
+    {
       "num": 43,
       "title": "겨울 변기커버 극세사 보온 시트커버",
       "price": "9천 원대",
