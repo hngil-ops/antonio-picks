@@ -3,6 +3,15 @@
   "disclosure": "쿠팡 파트너스 · 네이버 쇼핑커넥트 · 컬리큐레이터 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "products": [
     {
+      "num": 50,
+      "title": "온오프 필터 샤워기 · 1만 6천 원대",
+      "price": "1만 6천 원대",
+      "date": "01.02",
+      "tag": "필터샤워기 샤워기필터 온오프샤워기 2중필터 샤워기필터교체",
+      "url": "https://link.coupang.com/a/jYSbKQcT5U",
+      "thumb": "assets/thumbs/50.jpg"
+    },
+    {
       "num": 49,
       "title": "양면 발 각질 제거기 · 6천 원대",
       "price": "6천 원대",
